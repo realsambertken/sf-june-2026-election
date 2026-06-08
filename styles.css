@@ -1,0 +1,144 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    /* Brand Colors */
+    --color-dark-teal: #022729;
+    --color-seafoam: #50c0a9;
+    --color-aquamarine: #00b1b8;
+    --color-gold: #f9ba44;
+    --color-off-white: #fde2af;
+    --color-dark-blue: #016366;
+
+    /* Brand Typeface */
+    --font-primary: 'Inter', sans-serif;
+}
+
+
+body {
+  font-family: var(--font-primary);
+  background-color: var(--color-dark-teal);
+  color: var(--color-off-white);
+  line-height: 1.6;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem 2rem;
+}
+
+header img {
+    height: 64px;
+    width: auto;
+}
+
+nav {
+    display: flex;
+    gap: 2rem;
+    padding: 1rem 2rem;
+}
+
+nav a {
+    color: var(--color-off-white);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+nav a:hover {
+    color: var(--color-gold);
+}
+
+.intro {
+    text-align: center;
+    padding: 4rem 2rem 2rem;
+}
+
+.landing-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.landing-card {
+    background-color: var(--color-dark-blue);
+    border-radius: 8px;
+    padding: 2rem;
+    text-decoration: none;
+    color: var(--color-off-white);
+    display: block;
+}
+
+.landing-card h2 {
+    font-size: 1.4rem;
+    color: var(--color-gold);
+    margin-bottom: 0.75rem;
+}
+
+.landing-card:hover {
+  background-color: var(--color-aquamarine);
+}
+.landing-card:hover h2,
+.landing-card:hover p {
+    background-color: var(--color-aquamarine);
+    color: var(--color-dark-teal);
+}
+
+#map {
+  height: 600px;
+  width: 100%;
+  border-radius: 8px;
+  background-color: #022729;
+}
+
+.map-section {
+  padding: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.race-header {
+  padding: 3rem 2rem 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.race-header h1 {
+  font-size: 2rem;
+  color: var(--color-seafoam);
+  margin-bottom: 0.5rem;
+}
+
+.legend {
+  background-color: var(--color-dark-teal);
+  padding: 1rem;
+  border-radius: 8px;
+  border: 1px solid var(--color-seafoam);
+  color: var(--color-off-white);
+  font-family: var(--font-primary);
+  font-size: 0.85rem;
+  line-height: 1.8;
+}
+
+.legend h4 {
+  margin: 0 0 0.5rem 0;
+  color: var(--color-gold);
+  font-size: 0.9rem;
+}
+
+.legend span {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  margin-right: 8px;
+  vertical-align: middle;
+}
