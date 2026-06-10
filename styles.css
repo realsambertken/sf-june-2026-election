@@ -105,6 +105,12 @@ nav a:hover {
   margin: 0 auto;
 }
 
+.map-iframe {
+    width:: 75%;
+    margin: 0 auto;
+    align-content: center;
+}
+
 .race-header {
   padding: 3rem 2rem 1rem;
   max-width: 1200px;
@@ -142,3 +148,125 @@ nav a:hover {
   margin-right: 8px;
   vertical-align: middle;
 }
+
+.analysis-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 3rem 2rem;
+}
+
+.analyst-card {
+    display: flex;
+    gap: 2rem;
+    align-items: flex-start;
+    background-color: var(--color-seafoam);
+    border-radius: 8px;
+    padding: 2rem;
+}
+
+.analyst-photo {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.byline {
+    font-size: 1.4rem;
+    color: var(--color-dark-blue);
+    margin-bottom: 0.5rem;
+}
+
+.analyst-body {
+    color: var(--color-dark-teal);
+    line-height: 1.0;
+}
+
+.clips-section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+}
+
+.clips-heading {
+    font-size: 1.6rem;
+    color: var(--color-gold);
+    margin-bottom: 1.5rem;
+}
+
+.clips-grid {
+    display: flex;
+    flex-direction: column;
+}
+
+.clips-card {
+    background-color: var(--color-seafoam);
+    border-radius: 8px;
+    padding: 1.5rem;
+    margin-bottom: 1.2rem;
+    border-left: 1rem solid var(--color-aquamarine);
+}
+
+.clips-source {
+    font-weight: 700;
+    font-size: 0.85rem;
+    color: var(--color-dark-blue);
+    text-transform: uppercase;
+    letter-spacing: 0.05rem;
+    margin-bottom: 0.75rem;
+}
+
+.clips-text {
+    color: var(--color-dark-teal);
+    font-style: italic;
+    line-height: 1.7;
+    margin: 0;
+}
+
+.next-prop {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem 2rem 3rem;
+  text-align: right;
+}
+
+.next-prop-btn {
+  display: inline-block;
+  background-color: var(--color-dark-blue);
+  color: var(--color-gold);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.95rem;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  border: 1px solid var(--color-gold);
+}
+
+.next-prop-btn:hover {
+  background-color: var(--color-gold);
+  color: var(--color-dark-teal);
+}
+
+footer {
+    display: flex;
+    flex-direction: row;
+    width: 1200px;
+    margin: 0 auto;
+    margin-top: 2rem;
+    justify-content: center;
+    border-top: var(--color-gold);
+    border-top-width: 600px;
+}
+
+.footer-link {
+    color: var(--color-off-white);
+    padding: 1.2rem; 
+    font-weight: 400;
+    text-decoration: none;
+}
+
+.footer-link:hover {
+    color: var(--color-aquamarine);
+}
+

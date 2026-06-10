@@ -1,0 +1,7 @@
+._*
+.DS_Store
+GIS/
+Excel/
+summary.xml
+process_data.py
+*.qmd
